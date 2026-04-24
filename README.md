@@ -1,4 +1,4 @@
-# obdtemp
+# Gauge | Monitor de temperatura OBD2
 
 A new Flutter project.
 
